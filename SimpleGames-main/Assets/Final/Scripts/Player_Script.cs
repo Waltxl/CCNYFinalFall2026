@@ -30,9 +30,17 @@ public class Player_Script : MonoBehaviour
 
     public void OnCollisionEnter2D(Collision2D other)
     {
-        if (other.gameObject.CompareTag("Exit"))
+        if (other.gameObject.CompareTag("UpExit"))
         {
             SceneManager.LoadScene("UpSide");
+        }
+        else if (other.gameObject.CompareTag("LeftExit"))
+        {
+            SceneManager.LoadScene("LeftSide");
+        }
+        else if (other.gameObject.CompareTag("RightExit"))
+        {
+            SceneManager.LoadScene("RightSide");
         }
     }
 }

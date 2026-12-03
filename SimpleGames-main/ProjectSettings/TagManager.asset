@@ -10,6 +10,9 @@ TagManager:
   - Hazard
   - Exit
   - Zombie
+  - LeftExit
+  - RightExit
+  - UpExit
   layers:
   - Default
   - TransparentFX

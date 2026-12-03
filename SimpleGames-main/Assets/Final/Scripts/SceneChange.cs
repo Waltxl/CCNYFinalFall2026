@@ -3,8 +3,14 @@ using UnityEngine.SceneManagement;
 
 public class SceneChange : MonoBehaviour
 {
-    public void StartGameButton()
+    public string sceneToLoad;
+
+    private void OnCollisionEnter2D(Collision2D other)
     {
-        SceneManager.LoadScene("UpSide");
+        // Make sure your Player object has the "Player" tag
+        if (other.gameObject.CompareTag("Player"))
+        {
+            SceneManager.LoadScene(sceneToLoad);
+        }
     }
 }
