@@ -4,6 +4,7 @@ using UnityEngine.SceneManagement;
 public class Player_Script : MonoBehaviour
 {
     public float speed = 5f;
+    public int Health = 5;
 
     void Update()
     {
@@ -30,7 +31,11 @@ public class Player_Script : MonoBehaviour
 
     public void OnCollisionEnter2D(Collision2D other)
     {
-        if (other.gameObject.CompareTag("UpExit"))
+        if (other.gameObject.CompareTag("Zombie"))
+        {
+            TakeDamage(1);
+        }
+        else if (other.gameObject.CompareTag("UpExit"))
         {
             SceneManager.LoadScene("UpSide");
         }
@@ -42,5 +47,23 @@ public class Player_Script : MonoBehaviour
         {
             SceneManager.LoadScene("RightSide");
         }
+    }
+    public void TakeDamage(int Damage)
+    {
+        Health -= Damage;
+
+        Debug.Log("Player Health: " + Health);
+
+        if (Health <= 0)
+        {
+            Die();
+        }
+    }
+
+    void Die()
+    {
+        Debug.Log("Player Died!");
+
+        Destroy(gameObject);
     }
 }
