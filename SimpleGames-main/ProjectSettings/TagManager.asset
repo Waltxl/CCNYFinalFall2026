@@ -13,6 +13,9 @@ TagManager:
   - LeftExit
   - RightExit
   - UpExit
+  - Key
+  - Gate
+  - DownExit
   layers:
   - Default
   - TransparentFX

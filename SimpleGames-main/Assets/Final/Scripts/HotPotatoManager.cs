@@ -12,6 +12,8 @@ public class HotPotatoManager : MonoBehaviour
     public TextMeshProUGUI MessageText;
 
     public GameObject StartButton;
+    public GameObject KeyPrefab;
+    public Transform KeySpawnPoint;
 
     public int BombTime = 10;
     public int CooldownTime = 3;
@@ -246,6 +248,19 @@ public class HotPotatoManager : MonoBehaviour
         {
             MessageText.text = Winner.name + " Wins!";
             Debug.Log(Winner.name + " is the winner!");
+
+            // Check if the actual player won
+            if (GetAliveCount() == 1 &&
+                Winner.CompareTag("Player"))
+            {
+                MessageText.text = "You Won! You got the key!";
+
+                if (KeyPrefab != null && KeySpawnPoint != null)
+                {
+                    Instantiate(KeyPrefab, KeySpawnPoint.position,
+                        Quaternion.identity);
+                }
+            }
         }
         else
         {

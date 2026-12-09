@@ -842,7 +842,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
   m_Color: {r: 0.06368411, g: 0.25487742, b: 0.57861626, a: 1}
@@ -1049,7 +1049,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 100
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -1078,6 +1078,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Player_Script
   speed: 5
   Health: 5
+  RB: {fileID: 619564125}
+  Movement: {x: 0, y: 0}
 --- !u!114 &619564127
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1657,6 +1659,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 607777610}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &917862635
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 917862636}
+  m_Layer: 0
+  m_Name: KeySpawnPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &917862636
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 917862635}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -6.22, y: -4, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &964309676
 GameObject:
   m_ObjectHideFlags: 0
@@ -2156,6 +2189,8 @@ MonoBehaviour:
   RoundText: {fileID: 1858333527}
   MessageText: {fileID: 541250192}
   StartButton: {fileID: 184871165}
+  KeyPrefab: {fileID: 1406945445468470133, guid: 9feb90ad54701444f97e3dd13d42e20e, type: 3}
+  KeySpawnPoint: {fileID: 917862636}
   BombTime: 10
   CooldownTime: 3
   MaxRounds: 3
@@ -2520,7 +2555,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
   m_Color: {r: 0.043194447, g: 0.35220122, b: 0.08314198, a: 1}
@@ -3111,7 +3146,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
   m_Color: {r: 0.7924528, g: 0.7383229, b: 0.17693122, a: 1}
@@ -3495,3 +3530,4 @@ SceneRoots:
   - {fileID: 1216041921510814249}
   - {fileID: 2039427284}
   - {fileID: 1457068538}
+  - {fileID: 917862636}

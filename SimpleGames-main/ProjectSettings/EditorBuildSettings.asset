@@ -29,5 +29,11 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Final/LeftSide.unity
     guid: daf1737d306ea3247986097316c4ec28
+  - enabled: 1
+    path: Assets/Final/Game Over.unity
+    guid: d75954d95f978f747800009256296480
+  - enabled: 1
+    path: Assets/Final/Congratulation.unity
+    guid: c48fd093d15ba264d8495c4504a2af45
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0

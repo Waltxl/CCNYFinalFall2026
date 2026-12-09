@@ -2,10 +2,10 @@ using UnityEngine;
 
 public class ExtendedBlock : MonoBehaviour
 {
-    public float speed = 1f;
-    public float waitTime = 1f;
+    public float speed = 2f;
+    public float waitTime = 3f;
     public float originalSize = 1f;
-    public float maxSize = 2f;
+    public float maxSize = 10f;
     private Vector3 startPosition;
     private Vector3 originalScale;
     private bool extending = true;
@@ -36,6 +36,9 @@ public class ExtendedBlock : MonoBehaviour
 
             if (transform.localScale.y >= maxSize)
             {
+                transform.localScale = originalScale;
+                transform.position = startPosition;
+
                 extending = false;
                 timer = 0f;
             }
@@ -47,8 +50,6 @@ public class ExtendedBlock : MonoBehaviour
 
             if (timer >= waitTime)
             {
-                transform.localScale = originalScale;
-                transform.position = startPosition;
 
                 extending = true;
                 timer = 0f;
