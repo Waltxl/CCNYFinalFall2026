@@ -35,5 +35,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Final/Congratulation.unity
     guid: c48fd093d15ba264d8495c4504a2af45
+  - enabled: 1
+    path: Assets/Final/DownSide.unity
+    guid: c5c58cf0a3f6bb94d8a202bef8fd6bfd
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
